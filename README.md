@@ -15,7 +15,7 @@
 
 - 🎓 B.Tech Computer Science Engineering student at **CodingGita × Swaminarayan University**
 - 💻 Interested in software development and building practical applications
-- 🌱 Currently learning **Python, React Native, and Next.js**
+- 🌱 Currently learning **Data Structure and Algorithms**
 - 🚀 Exploring different areas of development while strengthening my programming fundamentals
 
 ---
